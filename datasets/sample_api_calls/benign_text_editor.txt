@@ -1,0 +1,14 @@
+# SYNTHETIC benign-style API trace (demo only)
+GetModuleHandleW
+LoadLibraryW
+GetProcAddress
+CreateFileW
+ReadFile
+HeapAlloc
+RegOpenKeyExW
+RegQueryValueExW
+CreateFileW
+WriteFile
+CloseHandle
+GetSystemInfo
+CloseHandle

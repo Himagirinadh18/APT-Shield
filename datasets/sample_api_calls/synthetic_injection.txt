@@ -1,0 +1,15 @@
+# SYNTHETIC trace: process-injection style behaviour (demo only, not real malware)
+GetModuleHandleW
+IsDebuggerPresent
+OpenProcessToken
+AdjustTokenPrivileges
+OpenProcess
+VirtualAllocEx
+WriteProcessMemory
+CreateRemoteThread
+InternetOpenA
+InternetConnectA
+HttpSendRequestA
+RegCreateKeyExW
+RegSetValueExW
+CloseHandle

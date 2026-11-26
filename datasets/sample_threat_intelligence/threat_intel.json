@@ -1,0 +1,16 @@
+{"threats": [
+ {"name": "DemoInjector", "category": "Injector / Loader", "severity": "high", "techniques": ["T1055", "T1106"], "description": "Sample entry: remote-thread injection behaviour."},
+ {"name": "DemoRansom", "category": "Ransomware", "severity": "critical", "techniques": ["T1486", "T1083", "T1070.004"], "description": "Sample entry: file enumeration, encryption, deletion."},
+ {"name": "DemoDownloader", "category": "Downloader", "severity": "medium", "techniques": ["T1105", "T1547.001"], "description": "Sample entry: fetches payload and persists via Run key."},
+ {"name": "DemoKeylogger", "category": "Spyware", "severity": "high", "techniques": ["T1056.001", "T1071.001"], "description": "Sample entry: hooks keyboard input and posts over HTTP."},
+ {"name": "DemoServiceImplant", "category": "Backdoor", "severity": "medium", "techniques": ["T1543.003", "T1622"], "description": "Sample entry: service persistence with anti-debugging."}],
+ "iocs": [
+ {"type": "sha256", "value": "demo-sample-injector", "threat": "DemoInjector", "severity": "high"},
+ {"type": "sha256", "value": "demo-sample-ransom", "threat": "DemoRansom", "severity": "critical"},
+ {"type": "sha256", "value": "demo-sample-downloader", "threat": "DemoDownloader", "severity": "medium"},
+ {"type": "domain", "value": "update-check.example.invalid", "threat": "DemoDownloader", "severity": "medium"},
+ {"type": "domain", "value": "cdn-sync.example.invalid", "threat": "DemoInjector", "severity": "high"},
+ {"type": "domain", "value": "keys-collector.example.invalid", "threat": "DemoKeylogger", "severity": "high"},
+ {"type": "ip", "value": "203.0.113.45", "threat": "DemoInjector", "severity": "high"},
+ {"type": "ip", "value": "198.51.100.77", "threat": "DemoKeylogger", "severity": "high"},
+ {"type": "ip", "value": "192.0.2.12", "threat": "DemoServiceImplant", "severity": "medium"}]}

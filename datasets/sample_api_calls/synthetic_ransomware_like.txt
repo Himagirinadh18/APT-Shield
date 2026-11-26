@@ -1,0 +1,16 @@
+# SYNTHETIC trace: ransomware-like file loop (demo only)
+CryptAcquireContextW
+CryptGenKey
+FindFirstFileW
+CreateFileW
+ReadFile
+CryptEncrypt
+WriteFile
+CloseHandle
+DeleteFileW
+FindFirstFileW
+CreateFileW
+ReadFile
+CryptEncrypt
+WriteFile
+DeleteFileW

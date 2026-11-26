@@ -1,0 +1,3 @@
+{"note": "SYNTHETIC trace: downloader + persistence (demo only)",
+ "api_calls": ["Sleep", "GetTickCount", "InternetOpenA", "InternetConnectA", "HttpSendRequestA", "InternetReadFile",
+   "URLDownloadToFileW", "CopyFileW", "RegCreateKeyExW", "RegSetValueExW", "CreateProcessW", "CreateServiceW", "StartServiceW"]}

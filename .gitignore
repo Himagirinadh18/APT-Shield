@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Local secrets, DB, uploads, and generated demo model
+.secret_key
+*.db
+*.sqlite*
+backend/storage/
+backend/app/ml/demo_model.pt
+
+# Node / Vite
+node_modules/
+frontend/dist/
+
+# Environment & OS
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
